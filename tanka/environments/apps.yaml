@@ -6,10 +6,10 @@ wordpress:
   - name: dote
     domain: dote.blog
     namespace: wordpress-dote
-    # test: newer sidecar images (other wordpress apps use lib defaults)
-    config:
-      nginx: nginx:1.30.9-alpine
-      redis: redis:7.4.12-alpine
+    # per-app _config overrides, e.g. to trial new images:
+    # config:
+    #   nginx: nginx:1.30.9-alpine
+    #   redis: redis:7.4.12-alpine
   - name: raynix
     domain: raynix.info
     namespace: wordpress-raynix
