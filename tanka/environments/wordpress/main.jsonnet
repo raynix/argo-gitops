@@ -8,7 +8,7 @@ function(name) {
     _config+:: {
       name: app.name,
       domain: app.domain,
-    },
+    } + std.get(app, 'config', {}),
 
     sealed_secret: secrets[app.name],
   },
