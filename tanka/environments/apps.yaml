@@ -52,6 +52,8 @@ component:
     namespace: kube-system
   - name: gateway-api
     namespace: kube-system
+    syncOptions:
+      - ServerSideApply=true
   - name: mysqld-exporter
   - name: cert-manager-config
 
