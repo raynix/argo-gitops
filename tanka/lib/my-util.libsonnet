@@ -59,7 +59,7 @@ local k = import 'k.libsonnet';
         syncOptions: [
           'CreateNamespace=true',
           'RespectIgnoreDifferences=true',
-        ],
+        ] + this.traverse(app, ['syncOptions'], []),
       },
     },
   },

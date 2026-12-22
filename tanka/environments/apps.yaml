@@ -104,6 +104,8 @@ helm:
     path: chart
     repoURL: https://github.com/istio-ecosystem/sail-operator
     targetRevision: 1.31.5
+    syncOptions:
+      - ServerSideApply=true
 
   - name: sealed-secrets
     path: helm/sealed-secrets
