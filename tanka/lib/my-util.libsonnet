@@ -67,7 +67,7 @@ local k = import 'k.libsonnet';
   gateway(domains, sites): {
     local site_domain(domains, site) =
       [domain for domain in domains if std.endsWith(site.domain, domain)][0],
-    apiVersion: 'gateway.networking.k8s.io/v1beta1',
+    apiVersion: 'gateway.networking.k8s.io/v1',
     kind: 'Gateway',
     metadata: {
       annotations: {
@@ -108,7 +108,7 @@ local k = import 'k.libsonnet';
   },
 
   http_route(service, domain, gateway, gateway_ns='istio-system', port_name='http'): {
-    apiVersion: 'gateway.networking.k8s.io/v1beta1',
+    apiVersion: 'gateway.networking.k8s.io/v1',
     kind: 'HTTPRoute',
     metadata: {
       name: service.metadata.name,
