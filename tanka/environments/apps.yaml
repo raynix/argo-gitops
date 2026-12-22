@@ -103,7 +103,7 @@ helm:
   - name: sail-operator
     path: chart
     repoURL: https://github.com/istio-ecosystem/sail-operator
-    targetRevision: 1.30.0
+    targetRevision: 1.31.5
 
   - name: sealed-secrets
     path: helm/sealed-secrets
