@@ -6,7 +6,7 @@
       "name": "default"
     },
     "spec": {
-      "version": "v1.30.0",
+      "version": "v1.31.6",
       "namespace": "istio-system",
       "updateStrategy": {
         "type": "InPlace",
